@@ -3,13 +3,13 @@
 /* Color palette */
 
 html {
-    --primary: #005f73;
-    --secondary: #001219;
-    --accent: #ee9b00;
-    --background: #f7f8f5;
-    --surface: #ffffff;
-    --text: #001219;
-    --border: #d4ded9;
+    --primary: #ffc8dd;
+    --secondary: #ffafcc;
+    --accent: #cdb4db;
+    --background: #ffeff5;
+    --surface: #fff9fb;
+    --text: #000d17;
+    --border: #a2d2ff;
     --danger: #9b2226;
 }
 
@@ -127,11 +127,13 @@ nav button {
     padding: 1rem;
     border-radius: 0.5rem;
 }
+
 .listings {
     display: flex;
     flex-wrap: wrap;
     gap: 1rem;
 }
+
 .listing-card {
     width: 300px;
     max-width: 100%;
@@ -147,16 +149,13 @@ nav button {
     object-fit: cover;
     border-radius: 0.5rem;
 }
-.price {
-    color: var(--primary);
-    font-size: 1.25rem;
-    font-weight: bold;
-}
+
 .property-image {
     width: 100%;
     max-width: 650px;
     border-radius: 0.5rem;
 }
+
 .actions {
     display: flex;
     align-items: center;
